@@ -10,43 +10,43 @@ The objective of this project is to analyze HR employee data and build an intera
 
 This project demonstrates the complete Data Analytics workflow:
 
-- Data Collection
-- Data Storage (MySQL)
-- Data Analysis (SQL)
-- Exploratory Data Analysis (Python)
-- Data Visualization (Power BI)
+* Data Collection
+* Data Storage (MySQL)
+* Data Analysis (SQL)
+* Exploratory Data Analysis (Python)
+* Data Visualization (Power BI)
 
 ---
 
 # 🎯 Objectives
 
-- Analyze employee attrition.
-- Identify workforce trends.
-- Compare salaries across departments.
-- Analyze the impact of overtime on employee attrition.
-- Build an interactive HR Analytics Dashboard.
+* Analyze employee attrition patterns.
+* Identify workforce trends and demographics.
+* Compare salary distribution across departments.
+* Analyze the impact of overtime on employee attrition.
+* Build an interactive HR Analytics Dashboard.
 
 ---
 
 # 📂 Dataset
 
-- **Dataset Name:** HR Employee Dataset
-- **Source:** Kaggle
-- **Total Employees:** 1470
+* **Dataset Name:** HR Employee Dataset
+* **Source:** Kaggle
+* **Total Employees:** 1470
 
 ---
 
 # 🛠️ Tools & Technologies
 
-- MySQL
-- Python
-- Jupyter Notebook
-- Pandas
-- NumPy
-- Matplotlib
-- Power BI
-- Git
-- GitHub
+* MySQL
+* Python
+* Jupyter Notebook
+* Pandas
+* NumPy
+* Matplotlib
+* Power BI
+* Git
+* GitHub
 
 ---
 
@@ -73,7 +73,8 @@ HR-Analytics-Dashboard
 │   └── HR_Analytics_Dashboard.pbix
 │
 ├── Images
-│   └── HR_dashboard.png
+│   ├── HR_dashboard.png
+│   └── HR_dashboard_2.png
 │
 ├── README.md
 ├── requirements.txt
@@ -86,16 +87,16 @@ HR-Analytics-Dashboard
 
 The SQL section of this project includes:
 
-- Database Creation
-- Table Creation
-- Data Import
-- Basic SQL Queries
-- Aggregate Functions
-- GROUP BY
-- HAVING
-- CASE Statements
-- Intermediate SQL Queries
-- Advanced SQL Queries
+* Database Creation
+* Table Creation
+* Data Import
+* Basic SQL Queries
+* Aggregate Functions
+* GROUP BY
+* HAVING
+* CASE Statements
+* Intermediate SQL Queries
+* Advanced SQL Queries
 
 ---
 
@@ -103,13 +104,13 @@ The SQL section of this project includes:
 
 Exploratory Data Analysis (EDA) includes:
 
-- Data Cleaning
-- Summary Statistics
-- Department Analysis
-- Salary Analysis
-- Employee Age Analysis
-- Attrition Analysis
-- Data Visualization
+* Data Cleaning
+* Summary Statistics
+* Department Analysis
+* Salary Analysis
+* Employee Age Analysis
+* Attrition Analysis
+* Data Visualization
 
 ---
 
@@ -117,43 +118,49 @@ Exploratory Data Analysis (EDA) includes:
 
 The dashboard includes:
 
-- Total Employees
-- Average Monthly Income
-- Average Employee Age
-- Total Attrition
-- Department-wise Employees
-- Gender Distribution
-- Employee Attrition Analysis
-- Employees by Job Role
-- Overtime Analysis
-- Employees by Age Group
-- Interactive Slicers
+* Total Employees
+* Average Monthly Income
+* Average Employee Age
+* Total Attrition
+* Department-wise Employee Distribution
+* Gender Distribution
+* Employee Attrition Analysis
+* Employees by Job Role
+* Overtime Analysis
+* Employees by Age Group
+* Interactive Slicers
 
 ---
 
 # 🔍 Key Insights
 
-- Total Employees: **1470**
-- Employee Attrition Rate: **16.12%**
-- Research & Development has the highest number of employees.
-- Employees working overtime have a higher attrition rate.
-- Most employees belong to the **25–35 years** age group.
-- Average Monthly Income is approximately **₹6,500**.
+* Total Employees: **1470**
+* Employee Attrition Rate: **16.12%**
+* Research & Development department has the highest number of employees.
+* Employees working overtime show higher attrition trends.
+* Most employees belong to the **25–35 years** age group.
+* Average Monthly Income is approximately **₹6,500**.
 
 ---
 
 # 🚀 Future Improvements
 
-- Predict employee attrition using Machine Learning.
-- Deploy the dashboard using Power BI Service.
-- Automate data refresh.
-- Connect the dashboard to a live SQL database.
+* Predict employee attrition using Machine Learning.
+* Deploy the dashboard using Power BI Service.
+* Automate data refresh.
+* Connect the dashboard with a live SQL database.
 
 ---
 
 # 📷 Dashboard Preview
 
+## Dashboard Page 1
+
 ![HR Analytics Dashboard](Images/HR_dashboard.png)
+
+## Dashboard Page 2
+
+![HR Analytics Dashboard Page 2](Images/HR_dashboard_2.png)
 
 ---
 
@@ -169,14 +176,14 @@ Interested in **Data Analytics, SQL, Python, Power BI, and Business Intelligence
 
 # 💼 Skills Demonstrated
 
-- SQL
-- Data Cleaning
-- Data Analysis
-- Exploratory Data Analysis (EDA)
-- Data Visualization
-- Power BI
-- Dashboard Design
-- Business Insights
+* SQL
+* Data Cleaning
+* Data Analysis
+* Exploratory Data Analysis (EDA)
+* Data Visualization
+* Power BI
+* Dashboard Design
+* Business Insights
 
 ---
 
