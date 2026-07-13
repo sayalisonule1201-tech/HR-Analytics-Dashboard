@@ -73,7 +73,7 @@ HR-Analytics-Dashboard
 │   └── HR_Analytics_Dashboard.pbix
 │
 ├── Images
-│   └── dashboard.png
+│   └── HR_dashboard.png
 │
 ├── README.md
 ├── requirements.txt
@@ -153,7 +153,7 @@ The dashboard includes:
 
 # 📷 Dashboard Preview
 
-![HR Analytics Dashboard](Images/dashboard.png)
+![HR Analytics Dashboard](Images/HR_dashboard.png)
 
 ---
 
