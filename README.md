@@ -316,7 +316,7 @@ The dashboard includes:
 
 # 📷 Dashboard Preview
 
-![HR Analytics Dashboard](Images/Dashboard.png)
+![HR Analytics Dashboard](Images/dashboard.png)
 
 ---
 
