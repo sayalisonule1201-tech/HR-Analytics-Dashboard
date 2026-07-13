@@ -74,7 +74,7 @@ HR-Analytics-Dashboard
 │
 ├── Images
 │   ├── HR_dashboard.png
-│   └── HR_dashboard_2.png
+│   └── HR_dashboard2.png
 │
 ├── README.md
 ├── requirements.txt
@@ -160,7 +160,7 @@ The dashboard includes:
 
 ## Dashboard Page 2
 
-![HR Analytics Dashboard Page 2](Images/HR_dashboard_2.png)
+![HR Analytics Dashboard Page 2](Images/HR_dashboard2.png)
 
 ---
 
