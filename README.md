@@ -156,9 +156,15 @@ The dashboard includes:
 
 ## Dashboard Page 1
 
+The first dashboard view shows the overall HR analytics summary without applying any filters.
+
 ![HR Analytics Dashboard](Images/HR_dashboard.png)
 
 ## Dashboard Page 2
+
+The second dashboard view demonstrates the interactive filtering capability of the dashboard.
+
+Filters such as **Gender, Job Role, Department, and other slicers** can be applied to analyze specific employee segments and observe changes in key metrics and visualizations.
 
 ![HR Analytics Dashboard Page 2](Images/HR_dashboard2.png)
 
